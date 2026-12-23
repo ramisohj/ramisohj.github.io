@@ -6,16 +6,345 @@ import '../styles/global.css';
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="description" content="Ramisohj" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Jhosimar Perez Zabalaga is a software engineer and QA professional with 6+ years of experience in backend development, microservices, automation, and cloud platforms." />
+    <meta name="theme-color" content="#08111f" />
+    <meta property="og:title" content="Jhosimar Perez Zabalaga — Software Engineer" />
+    <meta property="og:description" content="Practical software, thoughtful interfaces, and data-driven projects." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ramisohj.github.io/" />
     <link rel="icon" type="image/x-icon" href={import.meta.env.BASE_URL + '/favicon.ico'} />
-    <title>Ramisohj</title>
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <title>Jhosimar Perez Zabalaga — Software Engineer</title>
   </head>
   <body>
-    <main>
-      <h1>Ramisohj</h1>
-      <p>Welcome to your new Astro project.</p>
-      <a href="https://docs.astro.build">Read the Astro documentation</a>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Ramisohj home">
+          <span class="brand-mark" aria-hidden="true">JP</span>
+          <span>Jhosimar Perez</span>
+        </a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="https://www.linkedin.com/in/jhosimar-perez-zabalaga/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="nav-contact" href="https://github.com/ramisohj" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero container">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> Available for new opportunities</div>
+          <h1>Jhosimar Perez<br /><em>Software Engineer.</em></h1>
+          <p class="hero-intro">
+            6+ years building and maintaining software, from backend services
+            and cloud platforms to QA automation and enterprise applications.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experience">
+              View experience
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-secondary" href="#projects">
+              Explore projects
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Developer profile">
+          <div class="portrait-wrap">
+            <div class="portrait-grid"></div>
+            <img
+              src="/avatar.png"
+              alt="Ramisohj GitHub profile"
+              width="460"
+              height="460"
+            />
+            <div class="status-card">
+              <span class="status-dot"></span>
+              <div>
+                <strong>Open to work</strong>
+                <small>Software development</small>
+              </div>
+            </div>
+            <div class="code-card" aria-hidden="true">
+              <div class="code-dots"><i></i><i></i><i></i></div>
+              <code><span>const</span> developer = &#123;<br />&nbsp;&nbsp;curious: <b>true</b><br />&#125;;</code>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics container" aria-label="Profile summary">
+        <div><strong>6+</strong><span>Years of experience</span></div>
+        <div><strong>QA</strong><span>Automation &amp; release ownership</span></div>
+        <div><strong>Backend</strong><span>Java &amp; Spring Boot</span></div>
+        <div><strong>Cloud</strong><span>AWS &amp; microservices</span></div>
+      </section>
+
+      <section class="section container" id="about">
+        <div class="section-heading">
+          <span class="section-number">01</span>
+          <p>About me</p>
+        </div>
+        <div class="about-grid">
+          <h2>Building reliable software across the full delivery lifecycle.</h2>
+          <div class="about-copy">
+            <p>
+              I’m Jhosimar Perez Zabalaga, a software engineer based in Cochabamba,
+              Bolivia. I bring 6+ years of experience across backend development,
+              enterprise applications, test automation, cloud infrastructure, and QA leadership.
+            </p>
+            <p>
+              I enjoy solving complex problems, improving quality, and collaborating
+              across distributed teams. I’m comfortable owning work independently
+              while communicating clearly with engineers, QA specialists, and stakeholders.
+            </p>
+            <a class="text-link" href="https://github.com/ramisohj?tab=repositories" target="_blank" rel="noreferrer">
+              Browse my repositories <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="projects">
+        <div class="container">
+          <div class="section-heading light">
+            <span class="section-number">02</span>
+            <p>Selected work</p>
+          </div>
+          <div class="projects-heading">
+            <h2>Projects with purpose.</h2>
+            <a class="text-link light-link" href="https://github.com/ramisohj?tab=repositories" target="_blank" rel="noreferrer">
+              All projects <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card featured">
+              <div class="project-preview preview-fuel">
+                <img src="/fuel-bolivia.png" alt="Fuel Bolivia interactive map showing fuel stations in Cochabamba" loading="lazy" />
+              </div>
+              <div class="project-meta">
+                <div>
+                  <p>TypeScript · Web application</p>
+                  <h3>Fuel Bolivia</h3>
+                </div>
+                <a href="https://fuel-bol.vercel.app/" target="_blank" rel="noreferrer" aria-label="Visit Fuel Bolivia">↗</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-preview preview-fuel-app">
+                <img src="/fuel-bol-app.png" alt="Fuel Bol app map showing fuel availability in Cochabamba" loading="lazy" />
+              </div>
+              <div class="project-meta">
+                <div>
+                  <p>Android · Interactive map</p>
+                  <h3>Fuel Bol</h3>
+                  <p class="project-description">
+                    Find public fuel availability information for Bolivian stations,
+                    sourced from official institutions.
+                  </p>
+                </div>
+                <a href="https://play.google.com/store/apps/details?id=com.ramisohj.fuel_bol" target="_blank" rel="noreferrer" aria-label="Get Fuel Bol on Google Play">↗</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-preview preview-quake">
+                <div class="quake-orbit orbit-one"></div>
+                <div class="quake-orbit orbit-two"></div>
+                <div class="quake-center"><span></span></div>
+                <div class="quake-label">DATA / MAP</div>
+              </div>
+              <div class="project-meta">
+                <div>
+                  <p>Data · Visualization</p>
+                  <h3>Earthquakes Bolivia</h3>
+                </div>
+                <a href="https://github.com/ramisohj/earthquakes_bolivia" target="_blank" rel="noreferrer" aria-label="View Earthquakes Bolivia on GitHub">↗</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-preview preview-data">
+                <div class="chart-bars" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="chart-line" aria-hidden="true"></div>
+              </div>
+              <div class="project-meta">
+                <div>
+                  <p>Data science · Analysis</p>
+                  <h3>Data Visualization</h3>
+                </div>
+                <a href="https://github.com/ramisohj/visualizacion" target="_blank" rel="noreferrer" aria-label="View Data Visualization on GitHub">↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section experience-section container" id="experience">
+        <div class="section-heading">
+          <span class="section-number">03</span>
+          <p>Experience &amp; education</p>
+        </div>
+        <div class="experience-grid">
+          <div class="experience-column">
+            <h2>Professional journey.</h2>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="timeline-meta">
+                  <span>2025 — Present</span>
+                  <strong>NICE CXone</strong>
+                </div>
+                <div class="timeline-copy">
+                  <h3>Software Engineer — QA</h3>
+                  <p>
+                    Maintaining C# monolithic products and supporting digital contact
+                    features, deployments, bug fixes, release QA, and cross-team test coordination.
+                    Designing Playwright and API automation, owning regression and load testing,
+                    and leading technical documentation and release activities.
+                  </p>
+                  <div class="tag-list">
+                    <span>C#</span><span>Playwright</span><span>TypeScript</span><span>REST APIs</span><span>Cloud QA</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-meta">
+                  <span>2024 — 2025</span>
+                  <strong>Freelance</strong>
+                </div>
+                <div class="timeline-copy">
+                  <h3>Software Developer</h3>
+                  <p>
+                    Built Android applications with Kotlin, data pipelines and analytics,
+                    Spring Boot and FastAPI microservices, Docker deployments, Redis caching,
+                    PostgreSQL/PostGIS solutions, and Mapbox integrations.
+                  </p>
+                  <div class="tag-list">
+                    <span>Kotlin</span><span>Python</span><span>Spring Boot</span><span>PostGIS</span><span>Docker</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-meta">
+                  <span>2017 — 2024</span>
+                  <strong>Jalasoft</strong>
+                </div>
+                <div class="timeline-copy">
+                  <h3>Software Developer</h3>
+                  <p>
+                    Delivered outsourcing projects across microservices, Java, Kotlin,
+                    C#, ASP.NET, React, Angular, SQL Server, Oracle SQL, MongoDB,
+                    SharePoint, CI/CD, API and load testing, and international teams.
+                  </p>
+                  <div class="tag-list">
+                    <span>Java</span><span>C#</span><span>.NET</span><span>React</span><span>Angular</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <aside class="education-column">
+            <h3>Education</h3>
+            <article>
+              <span>2024 — 2025</span>
+              <strong>Data Science</strong>
+              <p>Universidad Mayor de San Simón</p>
+            </article>
+            <article>
+              <span>2017 — 2018</span>
+              <strong>Commercial Software Development</strong>
+              <p>Jalasoft Foundation</p>
+            </article>
+            <article>
+              <span>2012 — 2017</span>
+              <strong>Computer Science</strong>
+              <p>Universidad Mayor de San Simón</p>
+            </article>
+            <h3 class="languages-title">Languages</h3>
+            <article class="language-item"><strong>Spanish</strong><p>Native</p></article>
+            <article class="language-item"><strong>English</strong><p>Intermediate</p></article>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section container" id="skills">
+        <div class="section-heading">
+          <span class="section-number">04</span>
+          <p>What I work with</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skills-intro">
+            <h2>Tools for building complete solutions.</h2>
+          </div>
+          <div class="skill-list">
+            <article>
+              <span>01</span>
+              <h3>Backend engineering</h3>
+              <p>Java, Kotlin, C#, Spring Boot, FastAPI, REST APIs, microservices, and monolithic systems.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>QA &amp; automation</h3>
+              <p>Playwright, Cypress, Cucumber, JUnit, Jest, API testing, regression, load, and exploratory testing.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Data &amp; databases</h3>
+              <p>SQL Server, PostgreSQL/PostGIS, Oracle, MongoDB, Redis, Python, Power BI, Tableau, and ETL.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Cloud &amp; delivery</h3>
+              <p>AWS, Docker, Jenkins, CI/CD, Git, Linux, Jira, Agile/Scrum, and technical documentation.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact container">
+        <p>Let’s connect</p>
+        <h2>Open to software engineering opportunities.</h2>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:ramisohj@gmail.com">
+            ramisohj@gmail.com <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/jhosimar-perez-zabalaga/" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+        </div>
+        <div class="contact-details">
+          <span>Cochabamba, Bolivia</span>
+          <a href="tel:+59170764953">+591 70764953</a>
+        </div>
+      </section>
     </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">JP</span>
+          <span>Jhosimar Perez</span>
+        </a>
+        <p>© 2026 Jhosimar Perez Zabalaga. Built with Astro.</p>
+        <div class="footer-links">
+          <a href="https://github.com/ramisohj" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/jhosimar-perez-zabalaga/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

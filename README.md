@@ -25,5 +25,4 @@ To deploy manually, run the **Deploy Astro site to GitHub Pages** workflow from
 the Actions tab. In the repository settings, set **Pages → Build and deployment
 → Source** to **GitHub Actions**.
 
-The published site is available at
-<https://ramisohj.github.io/ramisohj/>.
+The published site is available at <https://ramisohj.github.io/>.
