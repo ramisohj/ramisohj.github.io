@@ -1,6 +1,6 @@
 # Ramisohj
 
-This project is built with [Astro](https://astro.build/).
+This project is built with [Astro](https://astro.build/). This is a Personal Website.
 
 ## Development
 
