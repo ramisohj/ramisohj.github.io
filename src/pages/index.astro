@@ -1,5 +1,15 @@
 ---
 import '../styles/global.css';
+import angostura from '../images/angostura.jpg';
+import tiraque from '../images/tiraque.jpg';
+import { getImage } from 'astro:assets';
+
+const tiraqueBackground = await getImage({
+  src: tiraque,
+  width: 1920,
+  format: 'webp',
+  quality: 75,
+});
 ---
 
 <!doctype html>
@@ -59,8 +69,8 @@ import '../styles/global.css';
           <div class="portrait-wrap">
             <div class="portrait-grid"></div>
             <img
-              src="/avatar.png"
-              alt="Ramisohj GitHub profile"
+              src={angostura.src}
+              alt="Jhosimar Perez at Angostura"
               width="460"
               height="460"
             />
@@ -79,7 +89,11 @@ import '../styles/global.css';
         </div>
       </section>
 
-      <section class="metrics container" aria-label="Profile summary">
+      <section
+        class="metrics container"
+        aria-label="Profile summary"
+        style={`--hero-background: url("${tiraqueBackground.src}")`}
+      >
         <div><strong>6+</strong><span>Years of experience</span></div>
         <div><strong>QA</strong><span>Automation &amp; release ownership</span></div>
         <div><strong>Backend</strong><span>Java &amp; Spring Boot</span></div>
