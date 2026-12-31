@@ -1,0 +1,575 @@
+---
+import '../styles/global.css';
+
+const supportImage = `${import.meta.env.BASE_URL}FuelBol-Support.jpeg`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Support FuelBol and help keep public fuel availability information accessible in Bolivia." data-i18n-content="metaDescription" />
+    <meta name="theme-color" content="#ed1c2a" />
+    <meta property="og:title" content="Support FuelBol" data-i18n-content="pageTitle" />
+    <meta property="og:description" content="Scan the payment QR code to support FuelBol." data-i18n-content="ogDescription" />
+    <meta property="og:image" content={new URL(supportImage, Astro.site).href} />
+    <meta property="og:type" content="website" />
+    <title data-i18n="pageTitle">Support FuelBol</title>
+    <link rel="icon" type="image/x-icon" href={import.meta.env.BASE_URL + 'favicon.ico'} />
+  </head>
+  <body class="support-body">
+    <header class="support-header">
+      <a class="support-brand" href="/" aria-label="FuelBol support home" data-i18n-aria-label="brandLabel">
+        <img class="support-brand-mark" src={import.meta.env.BASE_URL + 'main_logo.png'} alt="FuelBol Bolivia fuel map logo" />
+        <span>FuelBol <small>SUPPORT</small></span>
+      </a>
+      <a class="support-back" href="/" data-i18n="backToPortfolio">Back to portfolio <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main class="support-main">
+      <section class="support-intro" aria-labelledby="support-title">
+        <h1 id="support-title"><span data-i18n="heading">Help keep FuelBol</span> <em data-i18n="headingEmphasis">moving.</em></h1>
+        <p class="support-description" data-i18n="description">
+          FuelBol helps people find public fuel availability information across Bolivia.
+          If it has been useful to you, you can support its continued development.
+        </p>
+      </section>
+
+      <section class="support-content" aria-label="FuelBol support and sharing options" data-i18n-aria-label="supportOptions">
+        <figure class="support-qr-card">
+          <img
+            src={supportImage}
+            alt="FuelBol Support payment QR code from Banco Económico"
+            data-i18n-alt="qrAlt"
+            width="768"
+            height="1095"
+          />
+          <figcaption data-i18n="qrCaption">Scan the QR code with your banking app to support FuelBol.</figcaption>
+        </figure>
+
+        <div class="support-actions">
+          <p class="support-step">01 <span data-i18n="supportFuelBol">Support FuelBol</span></p>
+          <h2 data-i18n="everyBitHelps">Every bit helps.</h2>
+          <p class="support-copy" data-i18n="supportCopy">
+            Open your banking app and scan the QR code. Thank you for supporting FuelBol.
+          </p>
+          <a class="support-button support-button-primary" href={supportImage} download="FuelBol-Support.jpeg">
+            <span aria-hidden="true">↓</span> <span data-i18n="downloadImage">Download QR image</span>
+          </a>
+
+          <div class="support-divider"><span data-i18n="spreadTheWord">Spread the word</span></div>
+          <button class="support-button support-button-dark" id="share-image" type="button">
+            <span aria-hidden="true">↗</span> <span data-i18n="shareImage">Share image</span>
+          </button>
+          <button class="support-button support-button-light" id="copy-link" type="button" data-i18n="copyPageLink">
+            Copy page link
+          </button>
+
+          <p class="support-social-label" data-i18n="sharePage">Share the page</p>
+          <div class="support-socials">
+            <a class="support-social" id="share-whatsapp" href="https://wa.me/" target="_blank" rel="noreferrer">WhatsApp</a>
+            <a class="support-social" id="share-messenger" href="https://www.messenger.com/" target="_blank" rel="noreferrer">Messenger</a>
+            <a class="support-social" id="share-telegram" href="https://t.me/share/url" target="_blank" rel="noreferrer">Telegram</a>
+            <a class="support-social" id="share-tiktok" href="https://www.tiktok.com/" target="_blank" rel="noreferrer">TikTok</a>
+          </div>
+          <p class="support-hint" data-i18n="shareHint">
+            Share image opens your device’s share menu. Choose any installed social app; when image sharing isn’t supported, download the image and share it from the app.
+          </p>
+          <p class="support-status" id="share-status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <p class="support-note" data-i18n="supportNote">FuelBol is an independent project. Support is entirely optional.</p>
+    </main>
+
+    <footer class="support-footer">
+      <a href="/">Jhosimar Perez</a>
+      <span>FuelBol · Bolivia</span>
+    </footer>
+  </body>
+</html>
+
+<script define:vars={{ supportImage }}>
+  const translations = {
+    en: {
+      pageTitle: 'Support FuelBol',
+      metaDescription: 'Support FuelBol and help keep public fuel availability information accessible in Bolivia.',
+      ogDescription: 'Scan the payment QR code to support FuelBol.',
+      brandLabel: 'FuelBol support home',
+      backToPortfolio: 'Back to portfolio',
+      heading: 'Help keep FuelBol',
+      headingEmphasis: 'moving.',
+      description: 'FuelBol helps people find public fuel availability information across Bolivia. If it has been useful to you, you can support its continued development.',
+      supportOptions: 'FuelBol support and sharing options',
+      qrAlt: 'FuelBol Support payment QR code from Banco Económico',
+      qrCaption: 'Scan the QR code with your banking app to support FuelBol.',
+      supportFuelBol: 'Support FuelBol',
+      everyBitHelps: 'Every bit helps.',
+      supportCopy: 'Open your banking app and scan the QR code. Thank you for supporting FuelBol.',
+      downloadImage: 'Download QR image',
+      spreadTheWord: 'Spread the word',
+      shareImage: 'Share image',
+      copyPageLink: 'Copy page link',
+      sharePage: 'Share the page',
+      shareHint: 'Share image opens your device’s share menu. Choose any installed social app; when image sharing isn’t supported, download the image and share it from the app.',
+      supportNote: 'FuelBol is an independent project. Support is entirely optional.',
+      pageMessage: 'Support FuelBol and help keep public fuel availability information accessible in Bolivia.',
+      linkCopied: 'Page link copied. You can paste it into any app.',
+      copyFailed: 'Could not copy the link. Copy the page address from your browser instead.',
+      imageShareReady: 'Choose an app to share the FuelBol support image.',
+      pageShared: 'FuelBol support page shared.',
+      shareFallback: 'This browser cannot share files. The page link was copied instead; download the image to share it.',
+      shareUnavailable: 'Sharing is unavailable right now. Download the image or copy the page link to share it.',
+    },
+    es: {
+      pageTitle: 'Apoya a FuelBol',
+      metaDescription: 'Apoya a FuelBol y ayuda a mantener accesible la información pública sobre disponibilidad de combustible en Bolivia.',
+      ogDescription: 'Escanea el código QR para apoyar a FuelBol.',
+      brandLabel: 'Inicio de apoyo a FuelBol',
+      backToPortfolio: 'Volver al portafolio',
+      heading: 'Ayuda a que FuelBol',
+      headingEmphasis: 'siga avanzando.',
+      description: 'FuelBol ayuda a encontrar información pública sobre la disponibilidad de combustible en Bolivia. Si te ha sido útil, puedes apoyar su desarrollo.',
+      supportOptions: 'Opciones para apoyar y compartir FuelBol',
+      qrAlt: 'Código QR de Banco Económico para apoyar a FuelBol',
+      qrCaption: 'Escanea el código QR con tu aplicación bancaria para apoyar a FuelBol.',
+      supportFuelBol: 'Apoya a FuelBol',
+      everyBitHelps: 'Cada apoyo suma.',
+      supportCopy: 'Abre tu aplicación bancaria y escanea el código QR. Gracias por apoyar a FuelBol.',
+      downloadImage: 'Descargar imagen del QR',
+      spreadTheWord: 'Comparte la iniciativa',
+      shareImage: 'Compartir imagen',
+      copyPageLink: 'Copiar enlace de la página',
+      sharePage: 'Comparte la página',
+      shareHint: 'Compartir imagen abre el menú para compartir de tu dispositivo. Elige una aplicación instalada; si no permite compartir imágenes, descarga el archivo y compártelo desde la aplicación.',
+      supportNote: 'FuelBol es un proyecto independiente. Apoyarlo es totalmente opcional.',
+      pageMessage: 'Apoya a FuelBol y ayuda a mantener accesible la información pública sobre disponibilidad de combustible en Bolivia.',
+      linkCopied: 'Enlace copiado. Ya puedes pegarlo en cualquier aplicación.',
+      copyFailed: 'No se pudo copiar el enlace. Copia la dirección desde el navegador.',
+      imageShareReady: 'Elige una aplicación para compartir la imagen de apoyo a FuelBol.',
+      pageShared: 'Se compartió la página de apoyo a FuelBol.',
+      shareFallback: 'Este navegador no permite compartir archivos. Se copió el enlace; descarga la imagen para compartirla.',
+      shareUnavailable: 'No se pudo compartir ahora. Descarga la imagen o copia el enlace para compartirlo.',
+    },
+  };
+  const preferredLanguage = navigator.languages?.[0] || navigator.language || 'en';
+  const language = /^es(?:-|$)/i.test(preferredLanguage) ? 'es' : 'en';
+  const copy = translations[language];
+  const status = document.querySelector('#share-status');
+  const pageMessage = copy.pageMessage;
+  const pageUrl = window.location.href;
+  const whatsapp = document.querySelector('#share-whatsapp');
+  const telegram = document.querySelector('#share-telegram');
+
+  document.documentElement.lang = language;
+  document.querySelectorAll('[data-i18n]').forEach((element) => {
+    element.textContent = copy[element.dataset.i18n];
+  });
+  document.querySelectorAll('[data-i18n-content]').forEach((element) => {
+    element.content = copy[element.dataset.i18nContent];
+  });
+  document.querySelectorAll('[data-i18n-alt]').forEach((element) => {
+    element.alt = copy[element.dataset.i18nAlt];
+  });
+  document.querySelectorAll('[data-i18n-aria-label]').forEach((element) => {
+    element.setAttribute('aria-label', copy[element.dataset.i18nAriaLabel]);
+  });
+
+  whatsapp.href = `https://wa.me/?text=${encodeURIComponent(`${pageMessage} ${pageUrl}`)}`;
+  telegram.href = `https://t.me/share/url?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(pageMessage)}`;
+
+  async function copyPageLink() {
+    try {
+      await navigator.clipboard.writeText(pageUrl);
+      status.textContent = copy.linkCopied;
+    } catch (error) {
+      status.textContent = copy.copyFailed;
+    }
+  }
+
+  document.querySelector('#copy-link').addEventListener('click', copyPageLink);
+
+  for (const id of ['#share-messenger', '#share-tiktok']) {
+    document.querySelector(id).addEventListener('click', () => {
+      void copyPageLink();
+    });
+  }
+
+  document.querySelector('#share-image').addEventListener('click', async () => {
+    try {
+      const response = await fetch(supportImage);
+      if (!response.ok) {
+        throw new Error(`Image request failed with status ${response.status}`);
+      }
+
+      const imageBlob = await response.blob();
+      const imageFile = new File([imageBlob], 'FuelBol-Support.jpeg', {
+        type: imageBlob.type || 'image/jpeg',
+      });
+
+      if (navigator.share && navigator.canShare?.({ files: [imageFile] })) {
+        await navigator.share({
+          files: [imageFile],
+          title: copy.pageTitle,
+          text: pageMessage,
+        });
+        status.textContent = copy.imageShareReady;
+      } else if (navigator.share) {
+        await navigator.share({
+          title: copy.pageTitle,
+          text: pageMessage,
+          url: pageUrl,
+        });
+        status.textContent = copy.pageShared;
+      } else {
+        await copyPageLink();
+        status.textContent = copy.shareFallback;
+      }
+    } catch (error) {
+      if (error instanceof DOMException && error.name === 'AbortError') {
+        return;
+      }
+      status.textContent = copy.shareUnavailable;
+    }
+  });
+</script>
+
+<style>
+  .support-body {
+    --support-red: #ed1c2a;
+    min-width: 0;
+    background: #f7f7f4;
+    color: #14171c;
+  }
+
+  .support-header {
+    min-height: 78px;
+    padding: 0 max(24px, calc((100% - 1120px) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e6e5e0;
+    background: rgba(255, 255, 255, .86);
+  }
+
+  .support-brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-weight: 850;
+    letter-spacing: -.04em;
+  }
+
+  .support-brand-mark {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+  }
+
+  .support-brand small {
+    display: block;
+    margin-top: 2px;
+    color: #85888d;
+    font-size: 8px;
+    letter-spacing: .16em;
+  }
+
+  .support-back {
+    min-height: 44px;
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    color: #4e535b;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .support-back:hover,
+  .support-footer a:hover {
+    color: var(--support-red);
+  }
+
+  .support-main {
+    width: min(100% - 48px, 1040px);
+    margin: 0 auto;
+    padding: 76px 0 64px;
+  }
+
+  .support-intro {
+    max-width: 700px;
+    margin: 0 auto 44px;
+    text-align: center;
+  }
+
+  .support-intro h1 {
+    margin: 0;
+    font-size: clamp(42px, 7vw, 72px);
+    line-height: 1;
+    letter-spacing: -.065em;
+  }
+
+  .support-intro h1 em {
+    color: var(--blue);
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 500;
+  }
+
+  .support-description {
+    max-width: 570px;
+    margin: 20px auto 0;
+    color: #656a73;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .support-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .86fr);
+    align-items: center;
+    gap: clamp(32px, 7vw, 86px);
+    padding: clamp(22px, 5vw, 54px);
+    border: 1px solid #e9e7e2;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 22px 65px rgba(32, 35, 40, .07);
+  }
+
+  .support-qr-card {
+    max-width: 440px;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(20, 23, 28, .09);
+  }
+
+  .support-qr-card img {
+    width: 100%;
+    height: auto;
+  }
+
+  .support-qr-card figcaption {
+    padding: 13px 15px;
+    color: #656a73;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .support-actions {
+    min-width: 0;
+  }
+
+  .support-step {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 14px;
+    color: var(--support-red);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 13px;
+  }
+
+  .support-step span {
+    color: #787d84;
+    font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: .11em;
+    text-transform: uppercase;
+  }
+
+  .support-actions h2 {
+    margin: 0;
+    font-size: clamp(34px, 4vw, 48px);
+    letter-spacing: -.06em;
+  }
+
+  .support-copy {
+    margin: 12px 0 23px;
+    color: #656a73;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .support-button {
+    width: 100%;
+    min-height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    cursor: pointer;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    transition: transform 160ms ease, background 160ms ease;
+  }
+
+  .support-button:hover {
+    transform: translateY(-2px);
+  }
+
+  .support-button-primary {
+    background: var(--support-red);
+    color: white;
+  }
+
+  .support-button-primary:hover {
+    background: #d81422;
+  }
+
+  .support-button-dark {
+    background: #17191e;
+    color: white;
+  }
+
+  .support-button-dark:hover {
+    background: #343840;
+  }
+
+  .support-button-light {
+    margin-top: 9px;
+    border-color: #e2e3e5;
+    background: #fff;
+    color: #292d33;
+  }
+
+  .support-divider {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 24px 0 14px;
+    color: #858991;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+
+  .support-divider::before,
+  .support-divider::after {
+    height: 1px;
+    flex: 1;
+    background: #ececee;
+    content: "";
+  }
+
+  .support-social-label {
+    margin: 19px 0 9px;
+    color: #696e76;
+    font-size: 11px;
+    font-weight: 750;
+  }
+
+  .support-socials {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .support-social {
+    min-height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #e8e9eb;
+    border-radius: 6px;
+    color: #353941;
+    font-size: 11px;
+    font-weight: 750;
+    transition: border-color 160ms ease, color 160ms ease;
+  }
+
+  .support-social:hover {
+    border-color: var(--support-red);
+    color: var(--support-red);
+  }
+
+  .support-hint,
+  .support-status {
+    min-height: 34px;
+    margin: 12px 0 0;
+    color: #777c84;
+    font-size: 11px;
+    line-height: 1.55;
+  }
+
+  .support-status {
+    min-height: 18px;
+    color: #4d5663;
+    font-weight: 700;
+  }
+
+  .support-note {
+    margin: 20px 0 0;
+    color: #7a7f86;
+    font-size: 11px;
+    text-align: center;
+  }
+
+  .support-footer {
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 max(24px, calc((100% - 1120px) / 2));
+    border-top: 1px solid #e6e5e0;
+    color: #777c84;
+    font-size: 11px;
+  }
+
+  .support-footer a {
+    color: #252930;
+    font-weight: 800;
+  }
+
+  @media (max-width: 760px) {
+    .support-main {
+      width: min(100% - 32px, 540px);
+      padding-top: 55px;
+    }
+
+    .support-intro {
+      margin-bottom: 30px;
+    }
+
+    .support-content {
+      grid-template-columns: 1fr;
+      gap: 30px;
+      padding: 20px;
+    }
+
+    .support-qr-card {
+      width: min(100%, 390px);
+    }
+  }
+
+  @media (max-width: 420px) {
+    .support-header {
+      min-height: 68px;
+      padding-inline: 16px;
+    }
+
+    .support-back {
+      font-size: 11px;
+    }
+
+    .support-content {
+      padding: 14px;
+    }
+
+    .support-footer {
+      padding-inline: 16px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .support-button,
+    .support-social {
+      transition: none;
+    }
+  }
+</style>
